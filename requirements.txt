@@ -1,0 +1,6 @@
+llama-inde
+llama-index-llms-ollama
+llama-index-embeddings-huggingface
+pypdf
+python-dotenv
+chromadb
